@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sumaqwasi - Party Decor & Special Occasions</title>
+  <meta name="description" content="Sumaqwasi: beautiful party decor for family and friends. Paper, resin, and decorative favors for baby showers, birthdays, and special moments." />
+  <style>
+    :root{
+      --bg: #fbf7f3;
+      --text: #2b2b2b;
+      --muted: #5b5b5b;
+      --accent: #8a4baf; /* elegant purple */
+      --accent-2: #e3c6ff;
+      --card: #fff;
+      --border: #e6e6e6;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{font-family: "Segoe UI", Roboto, Arial, sans-serif; color:var(--text); background:var(--bg); line-height:1.6}
+    header{background: linear-gradient(135deg, #fff 0%, #f8f0fb 60%); padding:40px 20px; text-align:center; border-bottom:1px solid var(--border)}
+    .logo{font-weight:800; font-size:2.2rem; letter-spacing:.5px; color:var(--accent)}
+    .tagline{color:var(--muted); margin-top:6px; font-size:1rem}
+    nav{margin-top:14px}
+    nav a{margin:0 10px; text-decoration:none; color:var(--accent); font-weight:600}
+    .container{max-width:1100px; margin:0 auto; padding:0 20px}
+    section{padding:48px 0}
+    h2{font-size:1.8rem; margin:0 0 12px}
+    p.lead{color:var(--muted); font-size:1.05rem; margin:0 0 20px}
+    .grid{display:grid; grid-template-columns:1fr; gap:20px}
+    @media (min-width: 768px){
+      .grid{grid-template-columns:1fr 1fr}
+    }
+    .card{background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; box-shadow:0 2px 6px rgba(0,0,0,.05)}
+    .card h3{margin-top:0}
+    .gallery{display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:12px}
+    .gallery img{width:100%; height:140px; object-fit:cover; border-radius:8px; border:1px solid var(--border)}
+    .cta{display:flex; gap:12px; align-items:center; justify-content:flex-start; flex-wrap:wrap; margin-top:8px}
+    .btn{display:inline-block; padding:.75rem 1rem; border-radius:999px; border:1px solid var(--accent); color:#fff; background:var(--accent); text-decoration:none; font-weight:600}
+    .btn.secondary{background:#fff; color:var(--accent); border:1px solid var(--accent)}
+    .contact{display:flex; flex-direction:column; gap:12px}
+    input, textarea{width:100%; padding:10px; border:1px solid var(--border); border-radius:6px; font-family:inherit}
+    footer{text-align:center; padding:20px; color:var(--muted); border-top:1px solid var(--border); background:#fff}
+    .small{font-size:.9rem; color:var(--muted)}
+    .note{font-size:.95rem; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Sumaqwasi</div>
+    <div class="tagline">Party decor for family, friends, and special moments — paper, resin, and beautiful ideas for baby showers, birthdays, and more.</div>
+    <nav aria-label="Site">
+      <a href="#about">About</a>
+      <a href="#services">What we do</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="about" aria-labelledby="about-title">
+      <div class="grid">
+        <div class="card" style="display:flex;flex-direction:column;justify-content:center;">
+          <h2 id="about-title" style="margin:0 0 8px">About Sumaqwasi</h2>
+          <p class="lead">
+            We are a family devoted to bringing special moments to our community with beautiful, thoughtful decor. We create with paper, resin, and other decorative materials to make your events unforgettable.
+          </p>
+          <p class="note" style="margin-top:6px">
+            Phone: 860-609-1849
+          </p>
+        </div>
+        <div class="card" aria-label="Values">
+          <h3>Our Mission</h3>
+          <p>To craft charming, elegant decor that celebrates life’s moments with care, creativity, and personal service.</p>
+          <p>We believe in helping families create memories through unique designs for baby showers, birthdays, anniversaries, and other occasions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" aria-labelledby="services-title">
+      <h2 id="services-title">What we offer</h2>
+      <p class="lead">Handmade decor and favors using paper crafts, resin pieces, and custom decorative items for special occasions.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Party Decor & Centerpieces</h3>
+          <p>Paper garlands, confetti, toppers, and elegant table decor crafted to match your theme.</p>
+        </div>
+        <div class="card">
+          <h3>Baby Showers & Favors</h3>
+          <p>Sweet, memorable keepsakes and hope-charm favors designed with love.</p>
+        </div>
+      </div>
+      <div class="grid" style="margin-top:14px">
+        <div class="card">
+          <h3>Birthday & Milestones</h3>
+          <p>Custom banners, signage, and decorative accents for any age and theme.</p>
+        </div>
+        <div class="card">
+          <h3>Custom Creations</h3>
+          <p>Special requests? We tailor pieces to your color palette and occasion.</p>
+        </div>
+      </div>
+      <div class="cta" aria-label="Payment options">
+        <a class="btn" href="#payment">Pay & Order</a>
+        <a class="btn secondary" href="#contact">Request Custom Sketch</a>
+      </div>
+      <p class="note" style="margin-top:8px">Note: For secure payments, we link to PayPal/Stripe on the payment page. We do not collect full card numbers here.</p>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery</h2>
+      <p class="lead">A peek at some of our recent work.</p>
+      <div class="gallery" aria-label="Sample decor gallery">
+        <!-- Replace src with your own images -->
+        <img src="https://via.placeholder.com/300x200.png?text=Decor+1" alt="Decor example 1" />
+        <img src="https://via.placeholder.com/300x200.png?text=Decor+2" alt="Decor example 2" />
+        <img src="https://via.placeholder.com/300x200.png?text=Decor+3" alt="Decor example 3" />
+        <img src="https://via.placeholder.com/300x200.png?text=Decor+4" alt="Decor example 4" />
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact & Orders</h2>
+      <p class="lead">Have a theme in mind? Let us know and we’ll craft something beautiful for your event.</p>
+      <form class="contact" action="#" method="post" onsubmit="return false;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+          <input type="text" name="name" placeholder="Your name" required />
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+        <textarea name="message" rows="5" placeholder="Tell us about your event, date, guest count, colors, and any ideas." required></textarea>
+        <div class="cta" style="justify-content:flex-start">
+          <button class="btn" type="submit">Send Message</button>
+          <a class="btn secondary" href="#payment">Pay / Order</a>
+        </div>
+      </form>
+      <p class="note" style="margin-top:8px">
+        Payment options: We securely process payments via PayPal or Stripe. After you submit, we’ll send a quote and secure checkout link.
+      </p>
+      <p class="note" style="margin-top:4px">Phone: 860-609-1849</p>
+    </section>
+  </main>
+
+  <!-- Simple payment info section (replace with real links/buttons as you set up) -->
+  <section id="payment" class="container" aria-labelledby="payment-title" style="padding-bottom:40px">
+    <div class="card" style="padding:20px">
+      <h2 id="payment-title" style="margin:0 0 8px">Pay & Order</h2>
+      <p class="lead" style="margin-top:0">Choose a secure way to pay and place your order. We’ll confirm details and timeline after you submit.</p>
+      <div class="cta">
+        <a class="btn" href="#" onclick="alert('Payment link goes here (PayPal/Stripe).')">Pay via PayPal</a>
+        <a class="btn secondary" href="#" onclick="alert('We will use Stripe checkout or direct invoice.')">Pay via Stripe</a>
+      </div>
+      <p class="note" style="margin-top:8px">If you prefer, you can call us at 860-609-1849 to place an order over the phone.</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Sumaqwasi • Bringing beautiful ideas to your especial moments
+  </footer>
+</body>
+</html>
